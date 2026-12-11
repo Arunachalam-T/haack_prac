@@ -10,7 +10,7 @@ dies=data['Dies']
 velocity=data['StageVelocity']
 #print(dies)
 centre=[]
-
+def anglefind(initial,)
 for i in range (len(dies)):
     sumx=0
     sumy=0
